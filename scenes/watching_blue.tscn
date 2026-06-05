@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://db7c1xl4y0iau"]
+
+[ext_resource type="Script" uid="uid://cr60ramvoyb7w" path="res://scenes/watching_blue.gd" id="1_enaib"]
+[ext_resource type="Script" uid="uid://dw6s85isla1lt" path="res://scenes/screen_effect.gd" id="2_hyndx"]
+
+[node name="WatchingBlue" type="Node"]
+script = ExtResource("1_enaib")
+
+[node name="ScreenEffect" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2_hyndx")
